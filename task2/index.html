@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Board</title>
+  <meta name="description" content="Search and filter internship listings by domain and work mode.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to listings</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Internship Board</h1>
+      <p class="tagline">Find an internship that fits your skills.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <form class="filters" id="filters" role="search" aria-label="Filter internships">
+      <div class="field field--search">
+        <label for="search">Search by title, skill or location</label>
+        <input id="search" name="search" type="search" placeholder="e.g. SQL, Pune, Figma" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="domain">Domain</label>
+        <select id="domain" name="domain">
+          <option value="">All domains</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="mode">Work mode</label>
+        <select id="mode" name="mode">
+          <option value="">Any mode</option>
+        </select>
+      </div>
+      <button type="reset" id="reset" class="btn btn--ghost">Clear filters</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="results" aria-labelledby="results-heading" tabindex="-1">
+      <h2 id="results-heading" class="visually-hidden">Internship listings</h2>
+      <ul id="list" class="grid"></ul>
+      <div id="message" class="message" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Sample data is fictional. Built with plain HTML, CSS and JavaScript.</p></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
